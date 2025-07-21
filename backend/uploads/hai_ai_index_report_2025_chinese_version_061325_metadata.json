@@ -3,16 +3,21 @@
     "producer": "Adobe PDF library 15.00",
     "creation_date": "2025-06-03T00:05:00+08:00",
     "modification_date": "2025-06-25T10:17:30-07:00",
+    "authors": [
+        "No Authors"
+    ],
+    "abstract": "The \"Artificial Intelligence Index Report 2025\" provides a comprehensive analysis of the current state and future trajectory of AI, focusing on its social, economic, and governance impacts. Key findings include significant advancements in AI hardware, inference cost reductions, and trends in AI publications and patents. The report highlights the increasing integration of AI into daily life, with notable progress in medical devices and autonomous vehicles. Investment in AI has surged, particularly in generative AI, with the U.S. leading in private investments. However, public trust in AI remains a challenge due to concerns about data protection and algorithmic bias. The report also notes a global increase in AI-related regulations and investments in AI infrastructure. Despite regional differences in optimism about AI, there is a general trend towards increased public optimism about AI's potential societal benefits. The report emphasizes the need for responsible AI practices and highlights the uneven development of the responsible AI ecosystem. Additionally, the report underscores the importance of AI in scientific and medical advancements, with AI-driven research receiving top academic honors. Overall, the report serves as a critical resource for stakeholders to make informed decisions about AI development and deployment.",
     "keywords": [
-        "年人工智能",
-        "指数报告",
-        "图表：",
-        "年人工智能指数报告",
-        "资料来源",
-        "arXiv",
-        "资料来源：",
-        "Epoch",
-        "Claude",
-        "RAI"
-    ]
+        "ai in science and medicine",
+        "artificial intelligence index report 2025",
+        "responsible ai adoption",
+        "generative ai investment",
+        "ai hardware development",
+        "ai publication and patent trends",
+        "ai model performance benchmarks",
+        "ai-powered medical devices",
+        "ai regulatory frameworks",
+        "ai education and workforce skills"
+    ],
+    "title": "hai_ai_index_report_2025_chinese_version_061325"
 }

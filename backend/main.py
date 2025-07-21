@@ -316,9 +316,36 @@ async def upload_files(background_tasks: BackgroundTasks, files: List[UploadFile
     }
 
 
+@app.post("/api/translate/")
+async def translate_text_endpoint(request: dict):
+    """
+    Translates the provided text to the target language.
+    
+    Request body should be a JSON object with:
+    - text: The text to translate
+    - target_lang: Target language code (default: 'en')
+    
+    Returns:
+        A dictionary with the translated text
+    """
+    try:
+        text = request.get("text")
+        target_lang = request.get("target_lang", "en")
+        
+        if not text:
+            raise HTTPException(status_code=400, detail="No text provided")
+            
+        translated_text = await translate_text(text, target_lang)
+        return {"translated_text": translated_text}
+        
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
 @app.get("/api/files/")
 async def get_uploaded_files():
-    """Returns a list of uploaded files with their translated and metadata counterparts.
+    """
+    Returns a list of uploaded files with their translated and metadata counterparts.
     
     Returns:
         A dictionary with a 'files' key containing a list of file objects.

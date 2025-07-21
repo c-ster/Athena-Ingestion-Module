@@ -4,6 +4,7 @@ python-multipart
 
 # For text extraction
 PyPDF2
+pdfplumber
 python-docx
 beautifulsoup4
 lxml

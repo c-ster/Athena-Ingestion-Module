@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Start SSE connection before uploading
         initializeSSE(fileStatusMap);
 
-        fetch('/api/upload/', {
+        fetch('http://localhost:8000/api/upload/', {
             method: 'POST',
             body: formData
         })
@@ -144,7 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Fetch and Render Uploaded Files ---
     function fetchAndRenderUploadedFiles() {
         console.log('Fetching uploaded files...');
-        fetch('/api/files/')
+        fetch('http://localhost:8000/api/files/')
             .then(response => {
                 if (!response.ok) {
                     throw new Error(`HTTP error! status: ${response.status}`);
